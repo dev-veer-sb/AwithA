@@ -10,7 +10,7 @@ export function Hero() {
         behavior: "smooth",
         block: "start",
       });
-    }, 10000); // Wait 5 seconds after page entry
+    }, 15000); // Wait 5 seconds after page entry
 
     return () => clearTimeout(timer);
   }, []);
