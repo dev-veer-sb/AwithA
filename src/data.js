@@ -9,12 +9,12 @@ import beach from './assets/beach.jpg';
 import car from './assets/car.jpg';
 import weddingSong from './assets/song.mp3';
 import lagnadaAkkiGantu from './assets/Bangle.png'
-import gamesDay from './assets/games.png'
-import guggala from './assets/guggala.png'
+import gamesDay from './assets/Games.png'
+import guggala from './assets/Guggala.png'
 import beegaruYedargolludaSangeet from './assets/Sangeet.png'
-import haldi from './assets/haldi.png'
+import haldi from './assets/Haldi.png'
 import weddingCeremonyReception from './assets/Reception.png'
-import weddingMuhurtham from './assets/MUHURTHAM.png'
+import weddingMuhurtham from './assets/Muhurtham.png'
 
 
 
