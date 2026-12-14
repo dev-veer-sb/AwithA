@@ -2,21 +2,47 @@ import Reveal from './Reveal.jsx';
 import { VENUE, WHATSAPP } from '../data.js';
 import { Heading, Photo } from './Common.jsx';
 
+
 export function Hero() {
   return (
     <section className="hero">
       <Reveal className="shubha">An Auspicious Wedding</Reveal>
-      <Reveal className="arch"><Photo id="main" alt="Amrut and Anusha" /></Reveal>
-      <Reveal as="h1" className="names"><span>Amrut</span><em>weds</em><span>Anusha</span></Reveal>
-      <Reveal className="date"><span>Monday</span><b>28<small>DEC 2026</small></b><span>9:00 AM</span></Reveal>
+      <Reveal className="arch">
+        <Photo id="main" alt="Amrut and Anusha" />
+      </Reveal>
+      <Reveal as="h1" className="names">
+        <span>Amrut</span><em>weds</em><span>Anusha</span>
+      </Reveal>
+      <Reveal className="date">
+        <span>Monday</span>
+        <b>28<small>DEC 2026</small></b>
+        <span>9:00 AM</span>
+      </Reveal>
       <Reveal as="p">SBS Garden, Mundargi Road, Gadag</Reveal>
+
+      {/* Scroll Down Indicator */}
+      <div
+        className="scroll-indicator"
+        onClick={() =>
+          document.getElementById("invite-section")?.scrollIntoView({
+            behavior: "smooth"
+          })
+        }
+      >
+        <span className="scroll-text">SCROLL TO EXPLORE</span>
+        <div className="scroll-arrows">
+          <span>⌄</span>
+          <span>⌄</span>
+        </div>
+      </div>
     </section>
   );
 }
 
+
 export function Invite() {
   return (
-    <section className="invite">
+    <section className="invite" id="invite-section">
       <Reveal className="frame">
         <p>Smt. Veena &amp; Sri. Vivekanand Badigannavar cordially invite you to the wedding ceremony of their beloved son <strong>Amrut</strong> with <strong>Anusha</strong>.</p>
         <p>Your gracious presence and blessings will make the occasion even more special.</p>
