@@ -1,43 +1,51 @@
 import Reveal from './Reveal.jsx';
 import { VENUE, WHATSAPP } from '../data.js';
 import { Heading, Photo } from './Common.jsx';
-
+import { useEffect } from "react";
 
 export function Hero() {
+   useEffect(() => {
+    const timer = setTimeout(() => {
+      document.getElementById("invite-section")?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }, 10000); // Wait 5 seconds after page entry
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  const scrollToInvite = () => {
+    document.getElementById("invite-section")?.scrollIntoView({
+      behavior: "smooth"
+    });
+  };
+
   return (
     <section className="hero">
       <Reveal className="shubha">An Auspicious Wedding</Reveal>
+
       <Reveal className="arch">
         <Photo id="main" alt="Amrut and Anusha" />
       </Reveal>
+
       <Reveal as="h1" className="names">
-        <span>Amrut</span><em>weds</em><span>Anusha</span>
+        <span>Amrut</span>
+        <em>weds</em>
+        <span>Anusha</span>
       </Reveal>
+
       <Reveal className="date">
         <span>Monday</span>
         <b>28<small>DEC 2026</small></b>
         <span>9:00 AM</span>
       </Reveal>
-      <Reveal as="p">SBS Garden, Mundargi Road, Gadag</Reveal>
 
-      {/* Scroll Down Indicator */}
-      <div
-        className="scroll-indicator"
-        onClick={() =>
-          document.getElementById("invite-section")?.scrollIntoView({
-            behavior: "smooth"
-          })
-        }
-      >
-        <span className="scroll-text">SCROLL TO EXPLORE</span>
-        <div className="scroll-arrows">
-          <span>⌄</span>
-          <span>⌄</span>
-        </div>
-      </div>
+      <Reveal as="p">SBS Garden, Mundargi Road, Gadag</Reveal>
     </section>
   );
 }
+
 
 
 export function Invite() {
