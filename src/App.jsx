@@ -3,6 +3,7 @@ import Opening from './components/Opening.jsx';
 import Countdown from './components/Countdown.jsx';
 import Events from './components/Events.jsx';
 import Story from './components/Story.jsx';
+import ScrollHint from './components/ScrollHint.jsx';
 import { Hero, Invite, Venue, Rsvp, Footer } from './components/Sections.jsx';
 import { ReadyContext } from './components/Reveal.jsx';
 import { useMusic } from './useMusic.js';
@@ -34,6 +35,7 @@ export default function App() {
         className={[started && 'show', playing && 'playing'].filter(Boolean).join(' ')}>
         {playing ? '❚❚' : '▶'}
       </button>
+      <ScrollHint visible={ready} />
       <audio {...audioProps} />
     </ReadyContext.Provider>
   );
