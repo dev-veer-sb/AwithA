@@ -36,10 +36,10 @@ export default function Events() {
               <h3>{ev.name}</h3>
               <div className="when">{ev.date}<br />{ev.time}</div>
               <div className="where">📍 {ev.venue}</div>
-              <div className="chip">
+              {/* <div className="chip">
                 <b>Dress code</b>
                 {ev.dress.map((line) => <div key={line}>{line}</div>)}
-              </div>
+              </div> */}
             </div>
           </article>
         ))}
